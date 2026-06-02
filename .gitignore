@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/papers/*.pdf
+data/chunks/chroma/
+data/chunks/*.json
+results/*.json
+.env

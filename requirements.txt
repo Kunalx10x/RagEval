@@ -1,0 +1,10 @@
+requests
+pymupdf
+sentence-transformers
+chromadb
+rank-bm25
+groq
+datasets
+ragas
+pandas
+streamlit

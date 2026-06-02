@@ -1,0 +1,10 @@
+experiment,variant,precision_at_k,recall_at_k,mrr,hit_at_k
+retrieval_mode,dense,0.5733,0.8722,0.7261,0.9
+retrieval_mode,hybrid,0.5867,0.7944,0.7417,0.8333
+retrieval_mode,rerank,0.6733,0.8778,0.7944,0.9333
+chunk_size,256,0.6067,0.9222,0.8583,0.9667
+chunk_size,512,0.5867,0.7944,0.7417,0.8333
+chunk_size,1024,0.58,0.9278,0.7317,0.9667
+top_k,3,0.6333,0.7111,0.7167,0.7333
+top_k,5,0.5867,0.7944,0.7417,0.8333
+top_k,10,0.5167,0.9889,0.7646,1.0
